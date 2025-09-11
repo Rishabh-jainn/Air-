@@ -1,12 +1,13 @@
 import React from 'react'
 import { FaEnvelope, FaMapMarkedAlt,FaPhone } from 'react-icons/fa'
+import hero from "../assets/hero.png";
 
 const Contact = () => {
   return (
     <div className='bg-gray-100'>
           <div
         className="relative bg-black bg-cover bg-center h-96"
-        style={{ backgroundImage: "url('/src/assets/hero.png')" }}
+       style={{ backgroundImage: `url(${hero})` }}
       >
         <div className="absolute inset-0  bg-opacity-50 flex flex-col items-center justify-center">
           <h3 className="text-4xl md:text-6xl font-bold text-white mb-4">

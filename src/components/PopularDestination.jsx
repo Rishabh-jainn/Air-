@@ -1,56 +1,23 @@
-import React from "react";
+import gal1 from "../assets/gal1.jpg";
+import gal2 from "../assets/gal2.jpg";
+import gal3 from "../assets/gal3.png";
+import gal4 from "../assets/gal4.jpg";
+import gal5 from "../assets/gal5.webp";
+import gal6 from "../assets/gal6.webp";
+import hilltown from "../assets/hill town.jpg";
+import tourism from "../assets/tourism.jpg";
 
 const destinations = [
-  {
-    image: "/src/assets/gal1.jpg",
-    title: "Singapore",
-    subTitle: "Singapore, officialy thr Republic of Singapore, is a",
-    
-  },
-  {
-    image: "/src/assets/gal2.jpg",
-    title: "Thailand",
-    subTitle: "Thailand is a Southeast Asia country. It's known for",
-   
-  },
-  {
-    image: "/src/assets/gal3.png",
-    title: "Paris",
-    subTitle: "Paris, France's capital, is a major European city and a",
- 
-  },
-  {
-    image: "/src/assets/gal4.jpg",
-    title: "New Zealand",
-    subTitle: "New Zealand is an island country in the",
-    
-  },
-  {
-    image: "/src/assets/gal5.webp",
-    title: "Bora Bora",
-    subTitle: "Bora Bora is a small South Pacific island northwest of",
-   
-  },
-  {
-    image: "/src/assets/gal6.webp",
-    title: "London",
-    subTitle: "London, the capital of England and the United",
-   
-  },
-    {
-    image: "/src/assets/hill town.jpg",
-    title: "San Gimignano",
-    subTitle: "A small medieval hill town in the Tuscany region of central Italy, in the province of Siena.",
-   
-  },
-    {
-    image: "/src/assets/tourism.jpg",
-    title: " Amasra",
-    subTitle: " A historical fortress built in Roman times and expanded by the Byzantines, Genoese, and Ottomans.",
-    
-  },
-
+  { image: gal1, title: "Singapore", subTitle: "Singapore, officially ..." },
+  { image: gal2, title: "Thailand", subTitle: "Thailand is a Southeast..." },
+  { image: gal3, title: "Paris", subTitle: "Paris, France's capital..." },
+  { image: gal4, title: "New Zealand", subTitle: "New Zealand is an island..." },
+  { image: gal5, title: "Bora Bora", subTitle: "Bora Bora is a small island..." },
+  { image: gal6, title: "London", subTitle: "London, the capital of England..." },
+  { image: hilltown, title: "San Gimignano", subTitle: "A small medieval hill town..." },
+  { image: tourism, title: "Amasra", subTitle: "A historical fortress built..." },
 ];
+
 
 const PopularDestination = () => {
   return (
