@@ -18,7 +18,7 @@ const About = () => {
        <div className='container mx-auto px-4 py-12'>
         <div className='grid grid-cols-1 md:grid-cols-2 gap-8'>
                <div className='flex items-center justify-center'>
-                <img src='/src/assets/hero.png' alt="" className='rounded-lg shadow-md w-full h-auto'/>
+                <img src={hero} alt="" className='rounded-lg shadow-md w-full h-auto'/>
                </div>
                <div className='flex flex-col justify-center'> 
                 <h3 className='text-2xl font-bold mb-4'>Who We Are</h3>

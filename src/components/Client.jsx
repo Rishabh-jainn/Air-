@@ -1,29 +1,29 @@
-import React from "react";
-import {
-  FaPlane,
-  FaHotel,
-  FaConciergeBell,
-  FaUmbrellaBeach,
-} from "react-icons/fa";
+
+
+
+
+import me from "../assets/me.png";
+import me2 from "../assets/me2.png";
+import product24 from "../assets/product_24.png";
 
 const testimonials = [
   {
     name: "John Doe",
-    image: "/src/assets/me.png",
+    image: me,
     text: "This travel agency provided excellent service and helped us plan the perfect vacation.",
     location: "New York, USA",
   },
   {
     name: "Jane Smith",
-    image: "/src/assets/me2.png",
+    image: me2,
     text: "Amazing experience the tour guides were knowledgeable and the destinations were breakfast.",
     location: "London, UK",
   },
   {
     name: "Alice Johnson",
-    image: "/src/assets/product_24.png",
-    text: "Great customer services and feantastics travel paclages Will definitely book with them",
-    location: "Sydeny, Australia",
+    image: product24,
+    text: "Great customer services and fantastic travel packages. Will definitely book with them",
+    location: "Sydney, Australia",
   },
 ];
 

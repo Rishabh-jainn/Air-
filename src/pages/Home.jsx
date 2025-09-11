@@ -2,7 +2,7 @@ import React, { useState } from 'react'
  import PopularDestination from '../components/PopularDestination'
  import Services from '../components/Services'
  import Client from '../components/Client'
-
+import hero from "../assets/hero.png";
 
 const Home = () => {
 
@@ -10,7 +10,7 @@ const Home = () => {
   return (
        <>
     <div className='relative h-screen  bg-black bg-cover bg-center'
-    style={{backgroundImage: "url('/src/assets/hero.png')"}}>
+     style={{ backgroundImage: `url(${hero})` }} >
            <div className='absolute inset-0  bg-opacity-50 flex flex-col items-center justify-center'>
 
             <h1 className='text-4xl md:text-6xl font-bold text-white'>Explore the World with Us</h1>
