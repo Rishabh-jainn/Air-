@@ -1,7 +1,4 @@
 
-
-
-
 import me from "../assets/me.png";
 import me2 from "../assets/me2.png";
 import product24 from "../assets/product_24.png";

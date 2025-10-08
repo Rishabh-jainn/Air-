@@ -2,6 +2,7 @@ import React from 'react'
 import { NavLink } from 'react-router-dom'
 import {FaBars, FaTimes} from 'react-icons/fa'
 import { useState } from 'react'
+import logo from '../assets/Tavel.webp';
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false)
@@ -10,7 +11,7 @@ const Navbar = () => {
       <nav className='fixed m-4 top-0 right-0 left-0 shadow-lg z-50 bg-white'>
          <div className='container px-9 flex justify-between items-center h-16'>
                 <div className="flex items-center space-x-2">
-      <img src="/src/assets/Tavel.webp" alt="logo" height="60%" width="50px" />
+      <img src={logo} alt="logo" height="60%" width="50px" />
       <h3 className='text-2xl font-bold'>Air Travel</h3>
         </div>
          
